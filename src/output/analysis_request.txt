@@ -1,0 +1,4 @@
+User request: Create a comprehensive competitor analysis for Fidelity, AJ Bell, and Hargreaves Lansdown as asset management companies for investment decision in the EU/UK context.
+Scope: Company profiles + comparative analysis per provided templates. Include platform, data, product, technology strategies; pricing/fees; customer sentiment; recent developments (last 12 months); SWOT; recommendations for investors.
+Language: English.
+Date initialized: 2025-11-02.

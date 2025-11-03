@@ -1,0 +1,13 @@
+# gitignore template for LangChain products, e.g., LangGraph, LangSmith
+# website: https://www.langchain.com/
+# website: https://www.langchain.com/langgraph
+
+# LangGraph
+.langgraph_api/
+.DS_Store
+.env
+.idea/
+private_dot_env.txt
+src/__pycache__/
+src/.venv
+
